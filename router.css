@@ -1,0 +1,54 @@
+/* Router home page (index.html): one question, four doors. Loaded after styles.css, only on that page. */
+body.router {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at top, var(--navy) 0%, var(--ink) 70%);
+}
+.r-wrap { width: min(560px, 92vw); margin: 0 auto; padding: 56px 0 32px; display: flex; flex-direction: column; gap: 22px; }
+
+.r-head { text-align: center; }
+.r-mark { width: 64px; height: 40px; color: var(--green-hi); }
+.r-head h1 { margin: 8px 0 2px; font-size: 1.9rem; letter-spacing: 0.08em; }
+.r-line { margin: 0; color: var(--muted); }
+
+.r-ask { margin: 10px 0 0; text-align: center; font-weight: 600; font-size: 1.05rem; }
+
+.r-doors { display: flex; flex-direction: column; gap: 12px; }
+.r-door {
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: "title tag" "sub sub";
+  gap: 4px 12px; padding: 18px 20px; border-radius: var(--radius);
+  background: var(--panel); border: 1px solid var(--line);
+  color: var(--text); text-decoration: none;
+  transition: border-color .15s, transform .15s;
+}
+.r-door:hover, .r-door:focus-visible { border-color: var(--green); transform: translateY(-1px); outline: none; }
+.r-door strong { grid-area: title; font-size: 1.12rem; }
+.r-sub { grid-area: sub; color: var(--muted); font-size: 0.92rem; line-height: 1.45; }
+.r-tag {
+  grid-area: tag; align-self: start; white-space: nowrap;
+  font-size: 0.78rem; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--text);
+}
+.r-tag.free { background: var(--green); border-color: var(--green); color: #fff; }
+
+.r-more { margin: 0; text-align: center; font-size: 0.92rem; }
+.r-more a { color: var(--muted); }
+
+.r-foot { margin-top: 18px; text-align: center; font-size: 0.85rem; color: var(--muted); }
+.r-social { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 18px; }
+.r-social a { color: var(--muted); }
+.r-fine { margin: 12px 0 0; font-size: 0.75rem; opacity: 0.8; }
+
+/* Fruit pages (get-*.html): one screen, one product, one button. */
+.f-wrap { gap: 16px; padding-top: 28px; }
+.f-back { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); text-decoration: none; font-weight: 700; letter-spacing: 0.08em; }
+.f-mark { width: 36px; height: 22px; color: var(--green-hi); }
+.f-eyebrow { margin: 10px 0 0; color: var(--green-hi); text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; font-weight: 700; }
+.f-h1 { margin: 0; font-size: clamp(1.6rem, 6vw, 2.1rem); line-height: 1.2; }
+.f-img { width: 100%; max-height: 190px; object-fit: cover; object-position: top; border-radius: var(--radius); border: 1px solid var(--line); }
+.f-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.f-list li { position: relative; padding-left: 28px; line-height: 1.45; }
+.f-list li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--green-hi); font-weight: 700; }
+.f-buy { display: block; text-align: center; font-size: 1.1rem; padding: 15px 20px; margin-top: 6px; }
+.f-alt { text-align: center; color: var(--text); font-size: 0.95rem; }
+.f-fine { margin: 0; text-align: center; color: var(--muted); font-size: 0.8rem; }
+.f-more { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 8px; }

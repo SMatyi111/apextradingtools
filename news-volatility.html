@@ -13,6 +13,7 @@
 <meta property="og:image" content="https://smatyi111.github.io/apextradingtools/assets/newsvol-nfp.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="styles.css?v=20261029a">
+<link rel="stylesheet" href="fold.css?v=20261214b">
 </head>
 <body>
 
@@ -31,11 +32,8 @@
       <span class="brand-text">APXTT</span>
     </a>
     <nav>
-      <a href="index.html" data-goatcounter-click="nav-journal">Journal</a>
-      <a href="edge-check.html" data-goatcounter-click="nav-edge-check">Edge Check</a>
-      <a href="lot-size-calculator.html" data-goatcounter-click="nav-lot-size">Lot Size Calculator</a>
-      <a href="#how">How we test</a>
       <a href="#buy">Get it</a>
+      <a href="index.html">All tools</a>
     </nav>
   </div>
 </header>
@@ -103,7 +101,7 @@
 
 <section id="chart" class="section">
   <div class="wrap">
-    <h2>What you see on your chart</h2>
+    <details class="fold"><summary><h2 class="fold-h">What you see on your chart</h2></summary>
     <p class="shots-intro">Three moments of the same US jobs report (NFP), in MetaTrader&nbsp;5's Strategy Tester: a replay of
       2&nbsp;Oct&nbsp;2026 on real data, not a live chart and not a performance record. The panel shows how much of this hour's
       expected range has been used and a lot size scaled to it. On the chart, the blue band is the expected range, centred on
@@ -130,12 +128,13 @@
     </div>
     <p class="fine shots-note">Replay of 2 Oct 2026, tester (MT5 Strategy Tester, real EURUSD minute data). Size, not
       direction. Back-tested on one broker's data; your broker's ranges may differ.</p>
+  </details>
   </div>
 </section>
 
 <section id="how" class="section section-alt">
   <div class="wrap narrow">
-    <h2>How we test it</h2>
+    <details class="fold"><summary><h2 class="fold-h">How we test it</h2></summary>
     <p>Most indicators are sold on a backtest fitted to the same data it is shown on. We do the opposite: the model was
       fitted on 2018&ndash;2023 and scored on 2024&ndash;2026 data it never saw, and it is always compared with the free
       tools you already have.</p>
@@ -178,12 +177,13 @@
       <li>Back-tested on one broker's data; your broker's ranges may differ. Past accuracy does not guarantee future accuracy.</li>
       <li>Prototype. The public live track record starts on 19 October 2026 (below); until it has run for a while, every number above is from back-data. Not financial advice.</li>
     </ul>
+  </details>
   </div>
 </section>
 
 <section id="live" class="section">
   <div class="wrap narrow">
-    <h2>Live track record</h2>
+    <details class="fold"><summary><h2 class="fold-h">Live track record</h2></summary>
     <p>Back-tests can be tuned after the fact. A live log cannot. From <strong>Monday 19 October 2026</strong>, every hour,
       a public script commits the forecast for the next hour on 7 major pairs to GitHub <em>before the hour starts</em>,
       next to the two free yardsticks (ATR(14) and the 20-day same-hour average). After the hour, the actual range is
@@ -228,6 +228,7 @@
       <a href="https://github.com/SMatyi111/apxtt-newsvol-live" rel="noopener" data-goatcounter-click="out-github-newsvol">Code and full log</a> &middot;
       <a href="https://github.com/SMatyi111/apxtt-newsvol-live/blob/main/PREREGISTRATION.md" rel="noopener" data-goatcounter-click="out-github-newsvol-prereg">The rules (preregistration)</a> &middot;
       <a href="https://raw.githubusercontent.com/SMatyi111/apxtt-newsvol-live/main/scoreboard.json" rel="noopener" data-goatcounter-click="out-github-newsvol-scoreboard">Raw scoreboard</a></p>
+  </details>
   </div>
 </section>
 
@@ -236,7 +237,7 @@
     <h2>Get it</h2>
     <p>MT5 indicator (.ex5) for 7 USD majors, $19 early-access price. Free updates of the event list and model.</p>
     <p><a class="btn btn-green" href="https://stvert.gumroad.com/l/apxtt-news-volatility" data-goatcounter-click="gumroad-newsvol" rel="noopener">Get it &middot; $19</a></p>
-    <p class="fine">Meanwhile: our <a href="index.html">automated Excel trading journal</a>.</p>
+    <p class="fine">Meanwhile: our <a href="journal.html">automated Excel trading journal</a>.</p>
   </div>
 </section>
 </main>
@@ -315,5 +316,6 @@
 </script>
 <!-- Anonymous visit counts without cookies (GoatCounter, see privacy.html). The endpoint is set here only; change it if the account code differs. -->
 <script data-goatcounter="https://apxtt.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="js/fold.js?v=20261214b"></script>
 </body>
 </html>

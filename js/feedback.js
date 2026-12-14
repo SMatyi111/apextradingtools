@@ -52,7 +52,7 @@ var ENTRY_EMAIL = 'entry.2083535164';
     var id = "fb-" + page, pollKey = "apxtt-poll-" + page;
     var pollDone = !!getFlag(pollKey);
     var html = '<div class="wrap narrow">' +
-      '<h2 id="' + id + '-h">' + esc(cfg.heading || "Help us improve this tool") + "</h2>" +
+      '<details class="fold"><summary><h2 class="fold-h" id="' + id + '-h">' + esc(cfg.heading || "Help us improve this tool") + "</h2></summary>" +
       '<div class="fb-grid">' +
       (pollDone ? "" :
         '<div class="fb-card fb-poll" role="group" aria-labelledby="' + id + '-q">' +
@@ -71,7 +71,7 @@ var ENTRY_EMAIL = 'entry.2083535164';
       '<p class="fb-row"><button type="submit" class="btn btn-ghost fb-send">Send</button></p>' +
       '<p class="fb-status" role="status" aria-live="polite"></p>' +
       '<p class="fb-notice">Sent to our Google Form. Only what you write here is sent; add an email only if you want a reply.</p>' +
-      "</form></div></div>";
+      "</form></div></details></div>";
     sec.innerHTML = html;
     sec.setAttribute("aria-labelledby", id + "-h");
     sec.hidden = false;

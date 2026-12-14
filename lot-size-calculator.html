@@ -30,6 +30,7 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="fold.css?v=20261214b">
 </head>
 <body>
 
@@ -48,11 +49,8 @@
       <span class="brand-text">APXTT</span>
     </a>
     <nav>
-      <a href="index.html" data-goatcounter-click="nav-journal">Journal</a>
-      <a href="edge-check.html" data-goatcounter-click="nav-edge-check">Edge Check</a>
-      <a href="#conventions">Pip conventions</a>
-      <a href="#faq">FAQ</a>
-      <a href="news-volatility.html" data-goatcounter-click="nav-news-volatility">News Volatility</a>
+      <a href="#calc">Calculator</a>
+      <a href="index.html">All tools</a>
     </nav>
   </div>
 </header>
@@ -139,8 +137,8 @@
           <div id="ls-out" data-lots=""></div>
         </div>
         <!-- $5 phone risk-plan fake door removed 2026-11-11 (owner: "Stop the $5 test now"; 41 uses, 0 taps). risk-plan.html kept for old links. -->
-        <aside class="ls-cta rs" id="sheet">
-          <p><strong>Free: your prop-challenge risk sheet.</strong> Type your firm's rules. You get your max risk per trade and how many
+        <aside class="ls-cta rs" id="sheet"><details class="mini"><summary><strong>Free: your prop-challenge risk sheet</strong></summary>
+          <p> Type your firm's rules. You get your max risk per trade and how many
             losing trades your limits allow, on screen now and by email.</p>
           <div id="rs-form" class="rs-form" role="group" aria-label="Free risk sheet">
             <label>Account size ($)<input id="rs-bal" type="number" inputmode="decimal" min="0" step="any" value="100000"></label>
@@ -154,33 +152,19 @@
           <div id="rs-out" class="rs-out" hidden></div>
           <p class="ls-cta-fine">Free. We send your sheet and 3 short emails about prop-challenge risk, then stop unless you reply.
             Unsubscribe any time. Your email goes to our Google Form only when you press the button (<a href="privacy.html">privacy</a>).</p>
-        </aside>
-        <aside class="ls-cta" id="prop">
-          <p><strong>On a prop challenge?</strong> The Drawdown Rulebook turns your firm's daily and maximum loss limits into one
-            maximum risk per trade, with the odds of losing streaks worked out (10-page PDF). Or send us your firm's rules and get your
-            own one-page plan within 2 business days, with the Rulebook and the Excel journal included.</p>
-          <p class="ls-cta-links"><a class="btn btn-green" href="https://stvert.gumroad.com/l/prop-risk-kit" data-goatcounter-click="riskkit-tap" rel="noopener">Your risk plan, done for you &middot; $49</a>
-            <a class="btn btn-ghost" href="https://stvert.gumroad.com/l/drawdown-rulebook" data-goatcounter-click="rulebook-tap" rel="noopener">Drawdown Rulebook &middot; $15</a></p>
-          <p class="ls-cta-fine">One payment. Education, not financial advice; no results promised.</p>
-        </aside>
-        <aside class="ls-cta">
-          <p><strong>Log every trade's size, P/L and R automatically.</strong> The APXTT Excel trading journal calculates the lot size,
-            P/L and R:R from your entry and stop, and builds the statistics for you.</p>
-          <p class="ls-cta-links"><a class="btn btn-green" href="https://stvert.gumroad.com/l/apxtt-premium-journal" data-goatcounter-click="gumroad-journal" rel="noopener">Excel trading journal &middot; $19</a>
-            <a class="btn btn-ghost" href="https://stvert.gumroad.com/l/apxtt-free-demo" data-goatcounter-click="gumroad-demo" rel="noopener">Free demo</a></p>
-          <p class="ls-cta-fine">One payment, no subscription. Desktop Excel for Windows.</p>
-        </aside>
+        </details></aside>
+        <p class="ls-oneline">Prop challenge? <a href="get-risk-kit.html" data-goatcounter-click="riskkit-tap">Get your risk plan &rarr;</a> &middot; <a href="get-journal.html" data-goatcounter-click="gumroad-journal">Log trades in Excel &rarr;</a></p>
       </div>
     </form>
-    <p class="fine ls-privacy">Runs in your browser: nothing you type into the calculator is sent anywhere. The page counts anonymous visits and button clicks, with no cookies
+    <details class="mini fine ls-privacy"><summary>Runs in your browser; nothing you type is sent. Not financial advice.</summary><p>Runs in your browser: nothing you type into the calculator is sent anywhere. The page counts anonymous visits and button clicks, with no cookies
       (<a href="privacy.html">privacy notice</a>). The calculator's only request is for the day's ECB reference rates from <a href="https://frankfurter.dev" rel="noopener" data-goatcounter-click="out-frankfurter">frankfurter.dev</a>, kept on your device for 12 hours.
-      Spread, commission and slippage are not included. A calculator, not financial advice.</p>
+      Spread, commission and slippage are not included. A calculator, not financial advice.</p></details>
   </div>
 </section>
 
 <section id="conventions" class="section section-alt">
   <div class="wrap narrow">
-    <h2>Pip and contract conventions used here</h2>
+    <details class="fold"><summary><h2 class="fold-h">Pip and contract conventions used here</h2></summary>
     <p>Wrong pip sizes are the most common reason lot size calculators and journals give wrong answers (a JPY pair treated
       like EURUSD is off by a factor of 100). These are the values this page uses. If your broker differs, use the entry and stop
       prices instead of pips, and set the contract size under Broker settings.</p>
@@ -202,12 +186,13 @@
       Values per pip are converted to your account currency with the ECB reference rate of the day, or the rate you type.
       When the account currency is the pair's base currency (USDJPY on a USD account) and you enter prices, the conversion uses
       your entry price.</p>
+  </details>
   </div>
 </section>
 
 <section id="volatility" class="section">
   <div class="wrap narrow">
-    <h2>Coming soon: volatility-weighted lot size</h2>
+    <details class="fold"><summary><h2 class="fold-h">Coming soon: volatility-weighted lot size</h2></summary>
     <div class="ls-soon">
       <p class="ls-soon-tag">Planned feature &middot; not built yet</p>
       <p>A fixed stop of 20 pips means one thing in a quiet hour and another in the NFP hour. The planned version takes the expected
@@ -219,12 +204,13 @@
       <p class="fine">The indicator itself is available now for MT5:
         <a href="https://stvert.gumroad.com/l/apxtt-news-volatility" data-goatcounter-click="gumroad-newsvol" rel="noopener">News Volatility Warning, $19</a>.</p>
     </div>
+  </details>
   </div>
 </section>
 
 <section id="faq" class="section section-alt">
   <div class="wrap narrow">
-    <h2>FAQ</h2>
+    <details class="fold"><summary><h2 class="fold-h">FAQ</h2></summary>
     <h3>How is the lot size calculated?</h3>
     <p>Lot size = money at risk &divide; (stop distance in price &times; contract size &times; exchange rate from the quote currency
       to your account currency), rounded down to your broker's lot step. Example: a 10,000 USD account risking 1% (100 USD) on EURUSD
@@ -250,6 +236,7 @@
     <h3>Does it include spread and commission?</h3>
     <p>No. The risk is the loss between entry and stop. Spread, commission and slippage at the stop add to it, so a trade with a
       tight stop costs more than the number shown. <a href="edge-check.html">Edge Check</a> shows what costs do to a trade record.</p>
+  </details>
   </div>
 </section>
 
@@ -269,8 +256,9 @@
 </footer>
 <script src="js/lot-size.js?v=20261112a"></script>
 <script src="js/risk-sheet.js?v=20261112b"></script>
-<script src="js/feedback.js?v=20261029a"></script>
+<script src="js/feedback.js?v=20261214b"></script>
 <!-- Anonymous visit counts without cookies (GoatCounter, see privacy.html). The endpoint is set here only; change it if the account code differs. -->
 <script data-goatcounter="https://apxtt.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="js/fold.js?v=20261214b"></script>
 </body>
 </html>

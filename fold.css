@@ -1,0 +1,15 @@
+/* Folded sections on the long pages (tools/fold_sections.py). */
+details.fold > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::after { content: "+"; font-size: 1.6rem; line-height: 1; color: var(--green-hi); flex: none; }
+details.fold[open] > summary::after { content: "\2212"; }
+details.fold > summary .fold-h { margin: 0; font-size: 1.15rem; text-align: left; }
+details.fold[open] > summary { margin-bottom: 18px; }
+section:has(> .wrap > details.fold:not([open])) { padding-top: 18px; padding-bottom: 18px; }
+
+/* small inline folds (privacy notes, risk sheet) */
+details.mini > summary { cursor: pointer; list-style: none; }
+details.mini > summary::-webkit-details-marker { display: none; }
+details.mini > summary::after { content: " +"; color: var(--green-hi); font-weight: 700; }
+details.mini[open] > summary::after { content: " \2212"; }
+.ls-oneline { text-align: center; margin: 18px 0 0; }

@@ -11,6 +11,7 @@
 <meta property="og:description" content="Free statistics check for your trade history. Runs in your browser; nothing is uploaded.">
 <meta property="og:url" content="https://smatyi111.github.io/apextradingtools/edge-check.html">
 <link rel="stylesheet" href="styles.css?v=20261029a">
+<link rel="stylesheet" href="fold.css?v=20261214b">
 </head>
 <body>
 
@@ -30,9 +31,7 @@
     </a>
     <nav>
       <a href="#check">Check</a>
-      <a href="#read">How to read it</a>
-      <a href="#formats">File formats</a>
-      <a href="lot-size-calculator.html" data-goatcounter-click="nav-lot-size">Lot Size Calculator</a>
+      <a href="index.html">All tools</a>
     </nav>
   </div>
 </header>
@@ -45,12 +44,12 @@
     <p class="lead">Drop in your trade history. <strong>Edge Check</strong> tests whether your results stand out from luck after
       costs, checks whether they hold up across time, and simulates how many trades you would need before they mean something.</p>
     <div class="ec-privacy" role="note">
-      <strong>Your trades never leave your computer.</strong> This page reads the file inside your browser. The file is not
+      <strong>Your trades never leave your computer.</strong><details class="mini"><summary>How we make sure</summary> This page reads the file inside your browser. The file is not
       uploaded and nothing from it is stored on a server. You can disconnect from the internet after the page has loaded and it still works.
       <span class="ec-privacy-small">Two small exceptions, both optional or local: if you enter a paid report key, that key alone is
       sent to Gumroad to check it; and this browser remembers how many full reports you have used (stored only on your device).
       Separately, the page counts anonymous visits and button clicks, with no cookies; never your trades, file names or numbers
-      (<a href="privacy.html">privacy notice</a>).</span>
+      (<a href="privacy.html">privacy notice</a>).</span></details>
     </div>
     <p class="fine">A statistics tool, not financial advice &middot; past results do not guarantee future results</p>
   </div>
@@ -132,7 +131,7 @@
 
 <section id="read" class="section">
   <div class="wrap narrow">
-    <h2>How to read this</h2>
+    <details class="fold"><summary><h2 class="fold-h">How to read this</h2></summary>
     <ul class="steps">
       <li><strong>The question it answers:</strong> "Could results like mine come from a strategy with no edge, just luck?" It looks at your
         average result per trade after costs, how much the results vary, and how many trades there are.</li>
@@ -181,12 +180,13 @@
     <p class="fine">A statistics tool, not financial advice. Past results do not guarantee future results. A significant result can still come from data-mining
       if you tried many strategies (set N tried). Nothing here says anything about your future profits. The no-skill world assumes random direction with your
       real costs: the costs in your file (a cost entered as a credit, such as positive swap, is counted as zero there), or the cost per trade you set.</p>
+  </details>
   </div>
 </section>
 
 <section id="formats" class="section section-alt">
   <div class="wrap narrow">
-    <h2>File formats</h2>
+    <details class="fold"><summary><h2 class="fold-h">File formats</h2></summary>
     <ul class="steps">
       <li><strong>CSV</strong> (comma, semicolon or tab): a header row with <code>result</code> (or R, profit, pnl, pips), and ideally <code>date</code>, <code>symbol</code> and
         <code>cost</code> (cost per trade as a positive number). Dates like 2025-03-04 14:30 or 2025.03.04 work best.</li>
@@ -202,6 +202,7 @@
       <li><strong>MT4 Detailed Statement</strong> (HTML): beta, not yet tested on a real statement. Always compare the trade count and total with your statement.</li>
     </ul>
     <p class="fine">Reports in languages other than English are not recognised yet; use the export script or a CSV.</p>
+  </details>
   </div>
 </section>
 
@@ -221,8 +222,9 @@
 </footer>
 <script src="js/edge-check-examples.js?v=20261018a"></script>
 <script src="js/edge-check.js?v=20261029a"></script>
-<script src="js/feedback.js?v=20261029a"></script>
+<script src="js/feedback.js?v=20261214b"></script>
 <!-- Anonymous visit counts without cookies (GoatCounter, see privacy.html). The endpoint is set here only; change it if the account code differs. -->
 <script data-goatcounter="https://apxtt.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="js/fold.js?v=20261214b"></script>
 </body>
 </html>
