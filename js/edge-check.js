@@ -271,8 +271,10 @@
       var restN = n - best.n, restSum = 0;
       for (i = 0; i < n; i++) if (tr[i].date.slice(0, 4) !== best.year) restSum += net[i];
       var rm = restSum / restN;
-      add("bestyear", "Still positive without the best year", rm > 0 ? "pass" : "fail",
+      // same 10-trade minimum as the "years" and "oos" checks: one trade in a new year must not decide the verdict
+      if (restN >= 10) add("bestyear", "Still positive without the best year", rm > 0 ? "pass" : "fail",
         "without " + best.year + " (" + best.n + " trades): mean " + fmt(rm) + " over " + restN + " trades", rm);
+      else add("bestyear", "Still positive without the best year", "na", "only " + restN + " trade(s) outside " + best.year + "; needs at least 10");
     } else add("bestyear", "Still positive without the best year", "na", "needs trades in at least 2 calendar years");
     // top 5 trades
     if (n > 5) {
